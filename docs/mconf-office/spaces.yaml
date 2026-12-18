@@ -1,0 +1,54 @@
+# Spaces of Mconf's virtual office: what every version of the map must hold. Positions are not here; they are in current-map.md.
+# Names, themes and team names are in pt-br: they are what people read in the office.
+#
+# type:   meeting | event | production | dev | work | social | quiet | outdoor
+# opens:  portal  meeting in the Portal room picked by whoever walks in (worka-portal-bridge)
+#         bbb     direct meeting, always the same one
+#         tbd     must open a meeting, how is not decided
+#         none    opens no meeting
+# in_map: present  on the published map and meets its requirements
+#         partial  on the published map, but not meeting them all yet
+#         missing  not on the published map
+# theme:  the published map's or, for what it lacks, the wanted one; no field means not chosen yet
+# teams:  the teams a room's theme is built around; the map never shows them
+# id:     stable, never reused; not the portal bridge zone, which lives in the .tmj
+# requirements: numbers in requirements.md
+
+sectors:
+  dev: [Live, Mobile, Portal, Ops, Dados]
+  business: [Produto, Design, Atendimento e Suporte, Marketing, Comercial, CS]
+  admin: [Administrativo e Financeiro, RH e DP, Diretoria]
+
+spaces:
+  - {id: reunioes, name: Sala de Reuniões, type: meeting, sector: admin, teams: [Diretoria], opens: portal, in_map: partial, requirements: [R3, R4]}
+  - {id: sala1, name: Sala 1, type: meeting, sector: admin, teams: [RH e DP, Administrativo e Financeiro], opens: portal, in_map: partial, requirements: [R3, R4]}
+  - {id: sala2, name: Sala 2, type: meeting, sector: business, teams: [Comercial, CS, Marketing], theme: mercadinho, opens: portal, in_map: partial, requirements: [R3, R4]}
+  - {id: sala3, name: Sala 3, type: meeting, sector: business, teams: [Produto, Design], theme: prisão, opens: portal, in_map: partial, requirements: [R3, R4]}
+  # sala4: the Live's wildcard room, the one room tied to a team
+  - {id: sala4, name: Sala 4, type: meeting, sector: dev, teams: [Live, Mobile], theme: terror, opens: bbb, in_map: partial, requirements: [R3, R4]}
+  - {id: sala5, name: Sala 5, type: meeting, sector: business, teams: [Atendimento e Suporte], theme: sorveteria, opens: portal, in_map: partial, requirements: [R3, R4]}
+  - {id: sala6, name: Sala 6, type: meeting, sector: dev, teams: [Dados], opens: portal, in_map: missing, requirements: [R3, R4]}
+  - {id: sala7, name: Sala 7, type: meeting, sector: dev, teams: [Ops], opens: portal, in_map: missing, requirements: [R3, R4]}
+  - {id: portal, name: Sala 8, aka: Sala do Portal, type: meeting, sector: dev, teams: [Portal], theme: camping, opens: portal, in_map: present, requirements: [R3, R14]}
+
+  - {id: auditorio, name: Auditório, aka: Salão de Conferências, type: event, opens: portal, in_map: present, requirements: [R6]}
+  - {id: laboral, name: Laboral, type: event, theme: academia, opens: bbb, in_map: present, requirements: [R7]}
+
+  - {id: producao-dupla, name: Salas de produção para dois, type: production, count: 2, seats: 2, opens: tbd, in_map: missing, requirements: [R8]}
+  - {id: producao-cliente, name: Sala de produção para clientes, type: production, count: 1, seats: 6, opens: tbd, in_map: missing, requirements: [R8]}
+  - {id: live-dev, name: Salas dos desenvolvedores do Live, type: dev, sector: dev, teams: [Live], count: 6, opens: portal, in_map: missing, requirements: [R9]}
+  - {id: plugins, name: Sala de plugins, type: meeting, theme: sala de brinquedos, opens: tbd, in_map: missing, requirements: [R10]}
+
+  - {id: trabalho, name: Sala principal de trabalho, type: work, opens: none, in_map: present, requirements: [R18]}
+  - {id: areas-abertas, name: Áreas abertas de trabalho, type: work, opens: none, in_map: present, requirements: [R18]}
+
+  - {id: praca, name: Praça do logo, type: social, opens: none, in_map: present, requirements: [R19]}
+  - {id: copa, name: Copa, type: social, theme: Copa do Mundo, opens: bbb, in_map: present, requirements: [R19]}
+  - {id: sala-azul, name: Sala azul, type: social, opens: none, in_map: present, requirements: [R2]}
+
+  - {id: copa-laranja, name: Copa laranja, type: quiet, opens: none, in_map: partial, requirements: [R2, R11]}
+  - {id: musica, name: Sala de música, type: quiet, opens: none, in_map: present, requirements: [R11]}
+  - {id: banheiros, name: Banheiros, type: quiet, count: 2, opens: none, in_map: partial, requirements: [R11]}
+
+  - {id: jardim, name: Jardim, type: outdoor, opens: none, in_map: partial, requirements: [R11, R14]}
+  - {id: chegada, name: Chegada, type: outdoor, opens: none, in_map: missing, requirements: [R11, R12]}

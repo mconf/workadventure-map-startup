@@ -1,0 +1,122 @@
+{
+ "1": {
+  "name": "alta",
+  "tileset": "Office_interiors_shadowless_32x32",
+  "rect": [
+   18,
+   16,
+   18,
+   18
+  ]
+ },
+ "2": {
+  "name": "espada",
+  "tileset": "Office_interiors_shadowless_32x32",
+  "rect": [
+   18,
+   13,
+   18,
+   14
+  ]
+ },
+ "3": {
+  "name": "japonesa",
+  "tileset": "20_Japanese_interiors_32x32",
+  "rect": [
+   7,
+   8,
+   7,
+   10
+  ]
+ },
+ "4": {
+  "name": "palmeira",
+  "tileset": "2_LivingRoom_32x32",
+  "rect": [
+   13,
+   0,
+   14,
+   1
+  ]
+ },
+ "5": {
+  "name": "folhagem",
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   8,
+   56,
+   9,
+   58
+  ]
+ },
+ "6": {
+  "name": "suculenta",
+  "tileset": "Office_interiors_shadowless_32x32",
+  "rect": [
+   18,
+   11,
+   18,
+   11
+  ],
+  "note": "mesa"
+ },
+ "7": {
+  "name": "vaso verde",
+  "tileset": "16_Grocery_store_32x32",
+  "rect": [
+   0,
+   68,
+   0,
+   68
+  ],
+  "note": "mesa"
+ },
+ "8": {
+  "name": "vaso lilás",
+  "tileset": "16_Grocery_store_32x32",
+  "rect": [
+   11,
+   67,
+   11,
+   67
+  ],
+  "note": "mesa"
+ },
+ "9": {
+  "name": "vaso folha",
+  "tileset": "16_Grocery_store_32x32",
+  "rect": [
+   5,
+   70,
+   5,
+   70
+  ],
+  "note": "mesa"
+ },
+ "10": {
+  "name": "vaso amarelo",
+  "tileset": "16_Grocery_store_32x32",
+  "rect": [
+   6,
+   70,
+   6,
+   70
+  ],
+  "note": "mesa"
+ },
+ "11": {
+  "name": "árvore grande",
+  "tileset": "sheet",
+  "rect": [
+   15,
+   6,
+   18,
+   9
+  ],
+  "solid": [
+   1,
+   2
+  ],
+  "note": "jardim (garden.png)"
+ }
+}

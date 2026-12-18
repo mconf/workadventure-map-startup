@@ -1,0 +1,238 @@
+{
+ "A": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   13,
+   25,
+   14,
+   27
+  ]
+ },
+ "B": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   13,
+   28,
+   14,
+   30
+  ]
+ },
+ "C": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   15,
+   28,
+   15,
+   30
+  ]
+ },
+ "D": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   7,
+   56,
+   7,
+   58
+  ]
+ },
+ "E": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   6,
+   57,
+   6,
+   58
+  ]
+ },
+ "F": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   14,
+   63,
+   14,
+   64
+  ]
+ },
+ "G": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   15,
+   63,
+   15,
+   65
+  ]
+ },
+ "H": {
+  "tileset": "1_Generic_32x32",
+  "rect": [
+   7,
+   65,
+   7,
+   65
+  ]
+ },
+ "I": {
+  "tileset": "2_LivingRoom_32x32",
+  "rect": [
+   12,
+   0,
+   12,
+   2
+  ]
+ },
+ "J": {
+  "tileset": "2_LivingRoom_32x32",
+  "rect": [
+   10,
+   0,
+   11,
+   2
+  ]
+ },
+ "K": {
+  "tileset": "2_LivingRoom_32x32",
+  "rect": [
+   0,
+   5,
+   0,
+   6
+  ]
+ },
+ "L": {
+  "tileset": "2_LivingRoom_32x32",
+  "rect": [
+   12,
+   20,
+   12,
+   21
+  ]
+ },
+ "M": {
+  "tileset": "2_LivingRoom_32x32",
+  "rect": [
+   13,
+   21,
+   14,
+   23
+  ]
+ },
+ "N": {
+  "tileset": "2_LivingRoom_32x32",
+  "rect": [
+   15,
+   21,
+   15,
+   23
+  ]
+ },
+ "O": {
+  "tileset": "19_Hospital_32x32",
+  "rect": [
+   3,
+   11,
+   4,
+   13
+  ]
+ },
+ "P": {
+  "tileset": "19_Hospital_32x32",
+  "rect": [
+   2,
+   11,
+   2,
+   13
+  ]
+ },
+ "Q": {
+  "tileset": "19_Hospital_32x32",
+  "rect": [
+   1,
+   12,
+   1,
+   13
+  ]
+ },
+ "R": {
+  "tileset": "19_Hospital_32x32",
+  "rect": [
+   3,
+   14,
+   4,
+   16
+  ]
+ },
+ "S": {
+  "tileset": "19_Hospital_32x32",
+  "rect": [
+   2,
+   14,
+   2,
+   16
+  ]
+ },
+ "T": {
+  "tileset": "19_Hospital_32x32",
+  "rect": [
+   1,
+   15,
+   1,
+   16
+  ]
+ },
+ "U": {
+  "tileset": "22_Museum_32x32",
+  "rect": [
+   10,
+   36,
+   10,
+   37
+  ],
+  "note": "suspensa"
+ },
+ "V": {
+  "tileset": "22_Museum_32x32",
+  "rect": [
+   0,
+   44,
+   1,
+   46
+  ]
+ },
+ "W": {
+  "tileset": "22_Museum_32x32",
+  "rect": [
+   1,
+   47,
+   2,
+   49
+  ]
+ },
+ "X": {
+  "tileset": "22_Museum_32x32",
+  "rect": [
+   0,
+   47,
+   0,
+   48
+  ]
+ },
+ "Y": {
+  "tileset": "3_Bathroom_32x32",
+  "rect": [
+   0,
+   1,
+   1,
+   2
+  ],
+  "note": "floreiras"
+ },
+ "Z": {
+  "tileset": "4_Bedroom_32x32",
+  "rect": [
+   12,
+   81,
+   12,
+   82
+  ]
+ }
+}
