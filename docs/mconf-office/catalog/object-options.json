@@ -1,0 +1,123 @@
+{
+ "PA": {
+  "name": "cerca listrada amarela",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   4,
+   8,
+   6,
+   9
+  ]
+ },
+ "PB": {
+  "name": "cerca listrada vermelha",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   0,
+   8,
+   2,
+   9
+  ]
+ },
+ "PC": {
+  "name": "portão de obra amarelo",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   4,
+   6,
+   6,
+   7
+  ]
+ },
+ "PD": {
+  "name": "portão de obra vermelho",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   0,
+   6,
+   2,
+   7
+  ]
+ },
+ "PE": {
+  "name": "cone",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   31,
+   9,
+   31,
+   9
+  ]
+ },
+ "PF": {
+  "name": "cone na base",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   31,
+   10,
+   31,
+   11
+  ]
+ },
+ "PG": {
+  "name": "luz de obra",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   31,
+   7,
+   31,
+   7
+  ]
+ },
+ "PH": {
+  "name": "capacetes",
+  "tileset": "8_Worksite_32x32",
+  "rect": [
+   3,
+   11,
+   3,
+   12
+  ]
+ },
+ "PI": {
+  "name": "placa de perigo",
+  "tileset": "3_City_Props_32x32",
+  "rect": [
+   14,
+   7,
+   14,
+   9
+  ]
+ },
+ "PJ": {
+  "name": "cancela com PARE",
+  "tileset": "15_Police_Station_32x32",
+  "rect": [
+   27,
+   59,
+   31,
+   60
+  ]
+ },
+ "PK": {
+  "name": "cancela vertical",
+  "tileset": "15_Police_Station_32x32",
+  "rect": [
+   25,
+   61,
+   26,
+   65
+  ]
+ },
+ "PL": {
+  "name": "placa de perigo (só a placa)",
+  "tileset": "3_City_Props_32x32",
+  "rect": [
+   14,
+   8,
+   14,
+   8
+  ],
+  "note": "de parede"
+ }
+}
